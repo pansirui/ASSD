@@ -1,8 +1,4 @@
-<h1 align="center">ASSD</h1>
-
-<p align="center">
-  <strong>Amortized Self-Supervised Learning for Deblending of Simultaneous-Source Seismic Data</strong>
-</p>
+<h1 align="center">Amortized Self-Supervised Learning for Deblending of Simultaneous-Source Seismic Data</h1>
 
 <p align="center">
   <a href="#seismic-blending">Blending</a> &nbsp; &middot; &nbsp;
@@ -41,7 +37,7 @@ with a data-consistency (DC) projection.
 
 ![Random velocity models, acoustic modeling, receiver sampling, and firing-time distributions](figures/fig6.png)
 
-**Fig. 6. Data generation.** We simulate acoustic wave propagation in randomly
+**Data generation.** We simulate acoustic wave propagation in randomly
 folded and faulted velocity models using Ricker wavelets. We sample each wavefield
 at the receivers and blend the resulting traces using a randomized firing schedule.
 The histograms summarize the firing intervals across 500 training records for
