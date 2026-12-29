@@ -105,3 +105,7 @@ python train.py --profile mobil --input data/mobil/train --output runs/mobil_tra
 
 The default epoch counts are listed under [Pretrained models](#pretrained-models).
 To train on another dataset, change the profile and both paths together.
+
+## Contact
+
+If you have any questions, please feel free to contact me at [pansr24@mails.jlu.edu.cn](mailto:pansr24@mails.jlu.edu.cn).
