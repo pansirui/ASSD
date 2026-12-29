@@ -21,7 +21,7 @@ without optimizing its parameters at test time.
 
 ![Figure 2. Wavefields from shots 142 to 144 and blending at receiver channel 60](figures/fig2.png)
 
-**Fig. 2. Blending and pseudo-deblending.** At each receiver, traces from different
+**Blending and pseudo-deblending.** At each receiver, traces from different
 shots are shifted according to their firing times and summed into a continuous
 record. The adjoint operator extracts the recording window for shot 143, which
 still contains energy from shots 142 and 144.
@@ -30,7 +30,7 @@ still contains energy from shots 142 and 144.
 
 ![Figure 3. Self-supervised training, inference, and the unrolled deblending network](figures/fig3.png)
 
-**Fig. 3. ASSD overview.** The network takes a pseudoinverse reconstruction as input.
+**ASSD overview.** The network takes a pseudoinverse reconstruction as input.
 During training, a cyclic shift along the shot axis turns the first estimate into
 a pseudo-target. We reblend this target and apply the same network to the new
 pseudoinverse reconstruction. The loss compares the second estimate with the
@@ -39,7 +39,7 @@ with a data-consistency (DC) projection.
 
 ## Synthetic training data
 
-![Figure 6. Random velocity models, acoustic modeling, receiver sampling, and firing-time distributions](figures/fig6.png)
+![Random velocity models, acoustic modeling, receiver sampling, and firing-time distributions](figures/fig6.png)
 
 **Fig. 6. Data generation.** We simulate acoustic wave propagation in randomly
 folded and faulted velocity models using Ricker wavelets. We sample each wavefield
