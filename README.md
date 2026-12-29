@@ -106,6 +106,12 @@ python train.py --profile mobil --input data/mobil/train --output runs/mobil_tra
 The default epoch counts are listed under [Pretrained models](#pretrained-models).
 To train on another dataset, change the profile and both paths together.
 
+## Test Datasets
+
+The test datasets (Marmousi-II, SEAM Phase I, and Mobil AVO) are available on [Google Drive](https://drive.google.com/drive/folders/1dmqDBCVbtocsXmA7UTAqaBzXEEXaskJ8?usp=sharing).
+
+Please download the datasets and place them in the `data/` directory.
+
 ## Contact
 
 If you have any questions, please feel free to contact me at [pansr24@mails.jlu.edu.cn](mailto:pansr24@mails.jlu.edu.cn).
