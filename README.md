@@ -43,6 +43,8 @@ at the receivers and blend the resulting traces using a randomized firing schedu
 The histograms summarize the firing intervals across 500 training records for
 each acquisition geometry.
 
+The synthetic training datasets are available from the authors upon request. Please contact [pansr24@mails.jlu.edu.cn](mailto:pansr24@mails.jlu.edu.cn) to obtain them.
+
 ## Pretrained models
 
 Each checkpoint contains the network weights from the final training epoch.
